@@ -1,1 +1,1 @@
-Welcome to the onboard-releases wiki!
+Release Notes by Product quick links can be found on the sidebar nav to the right ====>
