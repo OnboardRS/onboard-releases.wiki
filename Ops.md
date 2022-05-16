@@ -1,4 +1,4 @@
 | Release | Status |Release Date |
 | --- | --- | --- |
-| [MM-1.0.0](../blob/master/Ops/MM-1.0.0.md) | Released |2022-05-12 |
-| [DMS-1.0.0](../blob/master/Ops/DMS-1.0.0.md) | Released |2022-04-27 |
+| [Ops-1](../blob/master/Ops/Ops-1.md) | Released |2022-05-12 |
+| [DMS-1](../blob/master/Ops/DMS-1.md) | Released |2022-04-27 |
