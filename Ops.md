@@ -1,6 +1,6 @@
 | Release | Status |Release Date |
 | --- | --- | --- |
-| [Ops-6](../blob/master/Ops/Ops-6.md) | In Progress |2022-07-22 |
+| [Ops-7](../blob/master/Ops/Ops-7.md) | Released |2022-08-05 |
 | [Ops-5](../blob/master/Ops/Ops-5.md) | Released |2022-07-08 |
 | [Ops-4](../blob/master/Ops/Ops-4.md) | Released |2022-06-24 |
 | [Ops-3](../blob/master/Ops/Ops-3.md) | Released |2022-06-10 |
