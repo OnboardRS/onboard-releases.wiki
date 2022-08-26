@@ -1,9 +1,10 @@
-| Release | Status |Release Date |
-| --- | --- | --- |
-| [MM-8](../blob/master/Marketing%20Materials/MM-8.md) | Released |2022-08-19 |
-| [MM-7](../blob/master/Marketing%20Materials/MM-7.md) | Released |2022-08-05 |
-| [MM-6](../blob/master/Marketing%20Materials/MM-6.md) | Released |2022-07-22 |
-| [MM-5](../blob/master/Marketing%20Materials/MM-5.md) | Released |2022-07-08 |
-| [MM-4](../blob/master/Marketing%20Materials/MM-4.md) | Released |2022-06-24 |
-| [MM-3](../blob/master/Marketing%20Materials/MM-3.md) | Released |2022-06-10 |
-| [MM-2](../blob/master/Marketing%20Materials/MM-2.md) | Released |2022-05-26 |
+Average: 39.57142857142857
+|Release|Status|Release Date|Points|
+|---|---|---|---|
+|[MM-8](../blob/master/Marketing%20Materials/MM-8.md)|Released|2022-08-19|47|
+|[MM-7](../blob/master/Marketing%20Materials/MM-7.md)|Released|2022-08-05|21|
+|[MM-6](../blob/master/Marketing%20Materials/MM-6.md)|Released|2022-07-22|27|
+|[MM-5](../blob/master/Marketing%20Materials/MM-5.md)|Released|2022-07-08|29|
+|[MM-4](../blob/master/Marketing%20Materials/MM-4.md)|Released|2022-06-24|45|
+|[MM-3](../blob/master/Marketing%20Materials/MM-3.md)|Released|2022-06-10|51|
+|[MM-2](../blob/master/Marketing%20Materials/MM-2.md)|Released|2022-05-26|57|
