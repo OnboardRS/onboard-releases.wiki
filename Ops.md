@@ -1,4 +1,4 @@
-Average: 41.666666666666664
+Average: 41.67
 |Release|Status|Release Date|Points|
 |---|---|---|---|
 |[Ops-9](../blob/master/Ops/Ops-9.md)|In Progress|2022-09-02|41|

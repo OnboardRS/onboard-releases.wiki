@@ -1,4 +1,4 @@
-Average: 39.57142857142857
+Average: 39.57
 |Release|Status|Release Date|Points|
 |---|---|---|---|
 |[MM-8](../blob/master/Marketing%20Materials/MM-8.md)|Released|2022-08-19|47|
