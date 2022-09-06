@@ -1,6 +1,7 @@
-Average: 39.57
+Average: 39.38
 |Release|Status|Release Date|Points|
 |---|---|---|---|
+|[MM-9](../blob/master/Marketing%20Materials/MM-9.md)|In Progress|2022-09-02|38|
 |[MM-8](../blob/master/Marketing%20Materials/MM-8.md)|Released|2022-08-19|47|
 |[MM-7](../blob/master/Marketing%20Materials/MM-7.md)|Released|2022-08-05|21|
 |[MM-6](../blob/master/Marketing%20Materials/MM-6.md)|Released|2022-07-22|27|
