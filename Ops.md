@@ -1,7 +1,7 @@
-Average: 41.2
+Average: 41.6
 |Release|Status|Release Date|Points|
 |---|---|---|---|
-|[Ops-10](../blob/master/Ops/Ops-10.md)|Released|2022-09-16|43|
+|[Ops-10](../blob/master/Ops/Ops-10.md)|Released|2022-09-16|47|
 |[Ops-9](../blob/master/Ops/Ops-9.md)|Released|2022-09-02|35|
 |[Ops-8](../blob/master/Ops/Ops-8.md)|Released|2022-08-19|43|
 |[Ops-7](../blob/master/Ops/Ops-7.md)|Released|2022-08-05|71|
